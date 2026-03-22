@@ -1,0 +1,9 @@
+# 1. Unzip and enter the folder
+unzip cloud-arch-chatbot.zip && cd cloud-arch-chatbot
+
+# 2. Init git and set your remote
+git init && git add . && git commit -m "feat: initial Cloud Architecture Chatbot"
+git remote add origin https://github.com/meetchristianjames/cloud-arch-chatbot.git
+
+# 3. Push
+git push -u origin main
